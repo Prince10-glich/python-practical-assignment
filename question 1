@@ -1,0 +1,8 @@
+totalPackages = 143
+batchSize = 15
+
+fullTrips = totalPackages // batchSize
+leftoverPackages = totalPackages % batchSize
+
+print(f"Full delivery trips: {fullTrips}")
+print(f"Leftover packages for partial trip: {leftoverPackages}")
